@@ -13,6 +13,10 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShopBasket.Infrastructure",
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShopBasket.API", "ShopBasket.API\ShopBasket.API.csproj", "{37EC00DE-65DA-4C41-9E46-D59AD560687D}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "BuildingBlocks", "BuildingBlocks", "{5E4177FF-0910-4526-9822-FE83AD1EFE32}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BuildingBlocks", "BuildingBlocks\BuildingBlocks\BuildingBlocks.csproj", "{9EDDDD20-6097-4658-981F-FE413BA6128A}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -35,6 +39,10 @@ Global
 		{37EC00DE-65DA-4C41-9E46-D59AD560687D}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{37EC00DE-65DA-4C41-9E46-D59AD560687D}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{37EC00DE-65DA-4C41-9E46-D59AD560687D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9EDDDD20-6097-4658-981F-FE413BA6128A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9EDDDD20-6097-4658-981F-FE413BA6128A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9EDDDD20-6097-4658-981F-FE413BA6128A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9EDDDD20-6097-4658-981F-FE413BA6128A}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -44,6 +52,7 @@ Global
 		{4A8D0158-7897-452F-A31F-F4E433408D72} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{DC897963-3470-4355-9058-8C28CA1CAD26} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
 		{37EC00DE-65DA-4C41-9E46-D59AD560687D} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{9EDDDD20-6097-4658-981F-FE413BA6128A} = {5E4177FF-0910-4526-9822-FE83AD1EFE32}
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
 		SolutionGuid = {BB8D6742-E473-46CB-8EE5-771945836AD4}
